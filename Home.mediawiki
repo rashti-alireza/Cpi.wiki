@@ -1,0 +1,4 @@
+Welcome to the Cpi wiki!
+
+The is a python script to serve the purpose of translating mathematical equations
+like tensorial equations to C programming language.
